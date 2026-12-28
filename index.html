@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f1f8ff">
+  <meta name="description" content="Portfolio kỹ thuật số của Hà Chí Kiên, sinh viên Trường Đại học Kinh tế – ĐHQGHN. Sáu bài thực hành công nghệ số và ứng dụng trí tuệ nhân tạo.">
+  <title>Hà Chí Kiên · Portfolio Kỹ thuật số cá nhân</title>
+  <link rel="icon" href="./logo.svg" type="image/svg+xml">
+  <!-- Các tệp chữ nằm trong thư mục fonts để có thể đọc ngoại tuyến. -->
+  <link rel="stylesheet" href="style.css">
+  <script src="noi-dung.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#noi-dung">Đến nội dung chính</a>
+  <!-- Điều hướng chính -->
+  <header class="topbar">
+    <div class="wrap top-inner">
+      <a class="brand" href="#trang-chu"><img src="./logo.svg" alt="" width="43" height="43">Hà Chí Kiên</a>
+      <nav aria-label="Điều hướng chính" id="menu">
+        <a href="#trang-chu" aria-current="location">Trang chủ</a>
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#du-an">Dự án</a>
+        <a href="#minh-chung">Minh chứng</a>
+        <a href="#ky-nang">Kỹ năng</a>
+        <a href="#tong-ket">Tổng kết</a>
+      </nav>
+      <a class="btn outline email-link" href="mailto:26052537@vnu.edu.vn" aria-label="Gửi email cho Hà Chí Kiên"><i data-i="mail"></i><span>Liên hệ</span></a>
+      <button class="square hamburger" aria-expanded="false" aria-controls="menu" aria-label="Mở trình đơn"><i data-i="menu"></i></button>
+    </div>
+  </header>
+
+  <main id="noi-dung">
+    <!-- Trang chủ -->
+    <section class="hero" id="trang-chu" aria-labelledby="headline">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <a class="hello" href="#gioi-thieu" aria-label="Giới thiệu về Hà Chí Kiên"><span>Xin chào, mình là <strong>Hà Chí Kiên</strong></span></a>
+          <h1 id="headline">Portfolio <span>Kỹ thuật số <em>cá nhân<svg viewBox="0 0 239 18" fill="none" aria-hidden="true"><path d="M4 14Q103 -2 234 9" stroke="#ff9bbd" stroke-width="6" stroke-linecap="round"/><path d="M43 15Q128 7 197 14" stroke="#ffb6ce" stroke-width="3" stroke-linecap="round"/></svg></em></span></h1>
+          <p class="course">Hành trình học tập môn <strong>Nhập môn <span>Công nghệ số</span> <span>và Ứng dụng Trí tuệ nhân tạo</span></strong></p>
+          <p class="purpose">Mình lưu lại sáu bài thực hành cùng ảnh chụp, những chỗ mình làm sai và cách mình kiểm tra lại kết quả.</p>
+          <div class="hero-actions">
+            <a class="btn solid" href="#du-an">Khám phá dự án <i data-i="arrow"></i></a>
+            <a class="btn white" href="#minh-chung"><i data-i="images"></i>Xem minh chứng</a>
+          </div>
+        </div>
+        <div class="art">
+          <img class="notebook" src="./so-tay.svg" alt="Sổ tay học tập của Hà Chí Kiên, lớp KTKT 1, với bản phác thảo máy tính và bảng tính" width="640" height="530" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+    <!-- Mỗi mốc liên kết trực tiếp đến một bài -->
+    <div class="wrap">
+      <section class="journey" id="hanh-trinh" aria-labelledby="journey-title">
+        <div class="journey-head">
+          <h2 id="journey-title"><i data-i="route"></i>Hành trình học tập</h2>
+          <a class="progress" href="#tong-ket" aria-label="Đã hoàn thành 6 trên 6 bài tập. Đến phần tổng kết">
+            <span>Đã hoàn thành <b>6/6 bài tập</b></span>
+            <progress max="6" value="6">100%</progress><i data-i="checkCircle"></i>
+          </a>
+        </div>
+        <ol class="route" id="road"></ol>
+      </section>
+    </div>
+    <!-- Thẻ sinh viên, mục tiêu và định hướng -->
+    <section class="wrap block about reveal" id="gioi-thieu" aria-labelledby="about-title">
+      <article class="id-card">
+        <div class="id-head"><i data-i="cap"></i>Trường Đại học Kinh tế – ĐHQGHN</div>
+        <div class="id-person">
+          <img class="avatar" src="./dai-dien.webp" loading="lazy" width="108" height="108" alt="Ảnh đại diện minh họa của Hà Chí Kiên">
+          <div><h3>Hà Chí Kiên</h3><p>Khoa Kế toán – Kiểm toán</p></div>
+        </div>
+        <dl><div><dt>Mã sinh viên</dt><dd>26052537</dd></div><div><dt>Lớp</dt><dd>KTKT 1</dd></div><div><dt>Năm học</dt><dd>2026–2027</dd></div></dl>
+        <a class="mail" href="mailto:26052537@vnu.edu.vn"><i data-i="mail"></i>26052537@vnu.edu.vn</a>
+      </article>
+      <div class="about-info">
+        <span class="overline">Giới thiệu</span>
+        <h2 id="about-title">Một chút về mình</h2>
+        <p>Mình là Kiên, sinh viên ngành Kế toán – Kiểm toán. Mình thích thử các công cụ mới khi làm bài cùng bạn bè. Lúc ôn chương “Tài khoản và ghi sổ kép”, mình nhận phần so đáp án với giáo trình. Có những câu đọc qua thấy hợp lý, đến khi tự định khoản mình mới nhận ra chỗ sai.</p>
+        <p>Mình muốn tập cách lưu chứng từ và sắp xếp số liệu sao cho người khác cũng có thể kiểm tra lại từng con số. Ở đây mình giữ cả bài nộp lẫn ghi chép trong lúc làm. Khi ôn lại hoặc chia sẻ với bạn, mình có thể mở đúng bước từng làm mình lúng túng.</p>
+        <div class="interest"><span><i data-i="bot"></i>Khám phá AI</span><span><i data-i="data"></i>Quản lý dữ liệu</span><span><i data-i="pen"></i>Sáng tạo nội dung</span><span><i data-i="users"></i>Làm việc nhóm</span></div>
+      </div>
+      <blockquote class="personal-quote">“Mình chỉ thật sự hiểu một con số khi có thể giải thích nó đến từ đâu.”</blockquote>
+    </section>
+    <!-- Danh sách bài tập. Nội dung chi tiết đặt tại noi-dung.js -->
+    <section class="block wash" id="du-an" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-heading reveal"><h2 id="projects-title">Dự án học tập</h2>
+        <p>Mỗi bài có ghi chép quá trình thực hiện, ảnh minh chứng và báo cáo Word đính kèm.</p></div>
+        <div class="grid cards" id="project-list"></div>
+      </div>
+    </section>
+    <!-- Thư viện ảnh, dữ liệu và video -->
+    <section class="wrap block" id="minh-chung" aria-labelledby="gallery-title">
+      <div class="section-heading flex-head reveal">
+        <div><h2 id="gallery-title">Thư viện minh chứng</h2></div>
+        <div class="filters" role="group" aria-label="Lọc loại minh chứng">
+          <button data-filter="all" aria-pressed="true">Tất cả</button><button data-filter="anh" aria-pressed="false">Hình ảnh</button><button data-filter="bang" aria-pressed="false">Bảng dữ liệu</button><button data-filter="video" aria-pressed="false">Video</button>
+        </div>
+      </div>
+      <div class="grid gallery" id="gallery"></div>
+      <p class="sr" id="filter-status" aria-live="polite"></p>
+    </section>
+    <!-- Tự đánh giá dựa trên sản phẩm -->
+    <section class="block wash" id="ky-nang" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-heading reveal"><span class="overline">Tự đánh giá</span><h2 id="skills-title">Kỹ năng mình đã rèn luyện</h2>
+        <p>Mình có thể tự thực hiện và kiểm tra phần lớn công việc. Hai kỹ năng mình muốn luyện thêm là đánh giá độ tin cậy của nguồn và viết prompt hiệu quả.</p></div>
+        <div class="skill-overview reveal">
+          <figure class="skill-ring" role="img" aria-label="Phân bố kỹ năng theo mức độ tự đánh giá">
+            <svg viewBox="0 0 200 200" aria-hidden="true" id="skill-arcs"></svg>
+            <figcaption aria-hidden="true"><strong id="skill-count"></strong>kỹ năng</figcaption>
+          </figure>
+          <div class="skill-key">
+            <div class="skill-key-head">
+              <h3>Mức độ thành thạo</h3>
+              <button id="clear-level" hidden>Xem tất cả</button>
+            </div>
+            <div id="skill-options" role="group" aria-label="Lọc bảng kỹ năng theo mức độ"></div>
+            <p id="skill-status" aria-live="polite">Chọn một mức trên biểu đồ để lọc bảng kỹ năng.</p>
+          </div>
+        </div>
+        <div class="skills reveal"><table><thead><tr><th>Kỹ năng</th><th>Việc mình làm được</th><th>Mức độ</th><th>Ứng dụng thực tế</th></tr></thead><tbody id="skills-list"></tbody></table></div>
+      </div>
+    </section>
+    <!-- Nhật ký cuối học phần -->
+    <section class="block wrap summary" id="tong-ket" aria-labelledby="end-title">
+      <div class="section-heading reveal"><h2 id="end-title">Nhìn lại học phần</h2></div>
+      <div class="outro">
+        <div class="takeaway reveal">
+          <i data-i="quote"></i>
+          <h3>Trước khi tin một kết quả, mình muốn biết cách kiểm tra lại nó.</h3>
+          <p>Ở bài đầu, mình nhìn tên <strong>DiChuyen.txt</strong> và tưởng đó là một tệp. Cột loại mục lại ghi “File folder”. Đến khi kiểm tra tài liệu ôn tập do AI soạn, mình gặp một vấn đề tương tự. Một lời giải trôi chảy vẫn có thể định khoản sai.</p>
+          <p>Điều mình tâm đắc nhất là biết chỉ ra chỗ sai và giải thích cách sửa với bạn cùng nhóm. Phải diễn đạt bằng lời của mình mới thấy phần nào mình thực sự hiểu.</p>
+          <a class="inline-link" href="#bai-4">Xem trải nghiệm làm việc nhóm <i data-i="arrow"></i></a>
+        </div>
+        <div class="reflections reveal">
+          <h3>Những việc từng khiến mình lúng túng</h3>
+          <details open><summary>Sắp xếp nội dung thế nào để dễ tìm?</summary><p>Một ảnh chụp riêng lẻ khó cho biết mình đã làm gì. Mình lập dàn ý trước, đặt mỗi ảnh cạnh thao tác cần giải thích và ghi rõ kết quả. Khi tìm lại bài, mình có thể đi từ tên kỹ năng đến đúng minh chứng.</p></details>
+          <details><summary>Nguồn được đánh giá cao có luôn phù hợp?</summary><p>Khi tìm hiểu điện mặt trời, mình nhận ra một báo cáo thị trường của tổ chức uy tín vẫn chưa trả lời được câu hỏi về hai thuật toán. Mình tách tiêu chí chất lượng nguồn khỏi mức độ liên quan, rồi đối chiếu với nghiên cứu có thực nghiệm.</p></details>
+          <details><summary>Vì sao prompt chi tiết vẫn có thể gây khó?</summary><p>Mình từng yêu cầu tóm tắt cả giải pháp trong khi đoạn gốc chỉ nêu nguyên nhân và hệ quả. So hai phiên bản giúp mình phát hiện mâu thuẫn đó. Lần sau mình sẽ yêu cầu đánh dấu ý còn thiếu và tự kiểm tra bản tóm tắt.</p></details>
+          <details><summary>Khi nào nên dừng hỏi AI?</summary><p>Mình tự phác ý trước, nhờ AI gợi ý cách phản biện rồi đóng cửa sổ trò chuyện và tự diễn giải. Nếu chưa giải thích được vì sao cần tách người giữ quỹ và người ghi sổ, mình quay lại giáo trình trước khi sửa bài.</p></details>
+        </div>
+      </div>
+      <div class="future reveal"><i data-i="compass"></i><div><h3>Học kỳ tiếp theo</h3><p>Mình sẽ tiếp tục lưu các bài tập, dữ liệu mẫu và bản sửa trong portfolio. Khi làm nghiên cứu hoặc đi thực tập, mình muốn áp dụng cách kiểm tra nguồn vào việc đối chiếu chứng từ, ghi lại các quyết định đã sửa và chỉ dùng dữ liệu được phép khi thử công cụ AI.</p></div></div>
+      <details class="letter"><summary>Lời kết gửi giảng viên</summary><p>Nếu chỉ nhìn ảnh cuối của Bài 1, em sẽ thấy tệp ghi chú đã trở về đúng thư mục. Đọc lại từng bước, em còn thấy lần mình tạo nhầm một thư mục có đuôi .txt. Đến bài nhóm, việc ghi lại câu trả lời gốc, chỗ sai và cách sửa giúp em giải thích với các bạn vì sao cần đổi một định khoản. Em muốn giữ thói quen này khi học kế toán và đi thực tập, để mỗi lần chỉnh một con số em đều biết mình đã dựa vào đâu.</p></details>
+      <details class="credits"><summary>Nguồn tư liệu và công cụ hỗ trợ</summary><p>Sáu báo cáo Word là nguồn nội dung chính. Một số ảnh chỉ giữ phần liên quan đến thao tác. Mình dùng Codex để hỗ trợ biên tập, viết mã và trình bày lại nội dung bảy trang của Bài 5. Video sử dụng số liệu giả định. Ảnh đại diện và các biểu tượng 3D do AI tạo.</p></details>
+    </section>
+  </main>
+  <footer><div class="wrap">
+    <div class="footer-row"><div><a class="brand" href="#trang-chu"><img src="./logo.svg" width="41" height="41" alt="">Portfolio Kỹ thuật số cá nhân</a>
+    <p>Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</p></div>
+    <div class="contact"><b>Hà Chí Kiên · KTKT 1</b><a href="mailto:26052537@vnu.edu.vn"><i data-i="mail"></i>26052537@vnu.edu.vn</a></div></div>
+    <div class="fine"><span>Portfolio được xây dựng nhằm phục vụ mục đích học tập và tự đánh giá năng lực số.</span><span>Năm học 2026–2027</span></div>
+  </div></footer>
+  <a class="back square" href="#trang-chu" aria-label="Quay lại đầu trang" hidden><i data-i="up"></i></a>
+
+  <!-- Hai lớp hộp thoại riêng để có thể mở ảnh từ trong một báo cáo -->
+  <dialog id="report" aria-labelledby="report-title">
+    <div class="report-head"><span id="report-label"></span><button class="inline-link" id="jump-photos" aria-label="Đến báo cáo Word và ảnh minh chứng"><i data-i="images"></i>Minh chứng</button><button type="button" class="square" data-close aria-label="Đóng bài tập" autofocus><i data-i="close"></i></button></div>
+    <div id="report-body"></div>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head"><span id="viewer-title"></span><div class="tools">
+      <button class="square" id="zoom" aria-label="Phóng to ảnh"><i data-i="zoom"></i></button>
+      <a class="square" download id="save" aria-label="Tải minh chứng"><i data-i="download"></i></a>
+      <button type="button" class="square" data-close aria-label="Đóng minh chứng" autofocus><i data-i="close"></i></button>
+    </div></div>
+    <div class="stage" id="stage"></div>
+    <div class="viewer-foot"><button id="prev" class="square" aria-label="Minh chứng trước"><i data-i="left"></i></button><div aria-live="polite" id="caption"></div><button id="next" class="square" aria-label="Minh chứng tiếp theo"><i data-i="right"></i></button></div>
+  </dialog>
+  <noscript>Vui lòng bật JavaScript để xem các bước, ảnh minh chứng và báo cáo Word của từng bài.</noscript>
+</body></html>

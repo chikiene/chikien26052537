@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 530" fill="none">
+  <title>Sổ tay học tập của Hà Chí Kiên</title>
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2="0.7" y2="1">
+      <stop stop-color="#558cff"/><stop offset="1" stop-color="#1941a9"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" x2="0.2" y1="0" y2="1">
+      <stop stop-color="#1c4272"/><stop offset=".26" stop-color="#8baaca"/><stop offset=".45" stop-color="#f3faff"/><stop offset=".61" stop-color="#879fb8"/><stop offset="1" stop-color="#1f3855"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="0" x2="1">
+      <stop stop-color="#dae4f3"/><stop offset=".04" stop-color="#fafbfc"/><stop offset=".1" stop-color="#fffefa"/><stop offset="1" stop-color="#fffeff"/>
+    </linearGradient>
+    <linearGradient id="pen" x1="0" x2="1">
+      <stop stop-color="#122d6a"/><stop offset=".24" stop-color="#2854b5"/><stop offset=".43" stop-color="#578eff"/><stop offset=".59" stop-color="#2457c5"/><stop offset=".93" stop-color="#0c308c"/><stop offset="1" stop-color="#0d2060"/>
+    </linearGradient>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="22" height="22"><path d="M22 0H0V22" stroke="#dce8fb" stroke-width="1.1"/></pattern>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="5" height="5"><path d="m-1 6 7-7" stroke="#4470c7" stroke-width=".9"/></pattern>
+    <pattern id="keys" width="14" height="8" patternUnits="userSpaceOnUse"><path d="M1 1h10l-1 5H0Z" fill="#5680c8"/></pattern>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="7" dy="14" stdDeviation="13" flood-color="#183772" flood-opacity=".22"/>
+      <feDropShadow dx="1" dy="4" stdDeviation="3" flood-color="#19326e" flood-opacity=".13"/>
+    </filter>
+    <filter id="small" x="-80%" y="-50%" width="260%" height="240%"><feDropShadow dx="3" dy="5" stdDeviation="4" flood-color="#162f74" flood-opacity=".32"/></filter>
+    <g id="loop">
+      <circle cx="16" cy="1" r="5.7" fill="#96adc9"/><circle cx="16" cy="0" r="4.8" fill="#182e53"/>
+      <path d="M-5 8C-28 4-13-9 6-6Q15-5 16 0" stroke="#234072" stroke-width="6" stroke-linecap="round"/>
+      <path d="M-6 7C-28 4-13-9 6-6Q15-5 16 0" stroke="url(#metal)" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M-12-4Q-6-8 7-6" stroke="#fdfeff" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g transform="rotate(-8 306 265)">
+    <g filter="url(#shadow)">
+      <path d="M112 49H487Q512 49 512 71V462Q512 479 494 479H111Q96 479 96 462V69Q96 49 112 49Z" fill="url(#cover)" stroke="#1c49a6" stroke-width="2"/>
+      <path d="M496 91H539Q548 91 548 99V138Q548 145 539 145H496" fill="#ff95b0"/>
+      <path d="M496 153H541Q548 153 548 162V200Q548 207 539 207H496" fill="#ffcf69"/>
+      <path d="M496 215H536Q544 215 544 224V261Q544 269 536 269H496" fill="#55bda9"/>
+      <rect x="104" y="53" width="400" height="415" rx="14" fill="#d8e3f4" stroke="#8caddc" stroke-width="2"/>
+      <rect x="102" y="50" width="399" height="413" rx="14" fill="#f9f8ed" stroke="#a5bce0"/>
+      <rect x="100" y="46" width="400" height="414" rx="14" fill="url(#sheet)" stroke="#b2c9ea"/>
+      <rect x="105" y="50" width="394" height="403" rx="14" fill="url(#grid)" opacity=".87"/>
+      <path d="M141 47V458" stroke="#f5b2bd" stroke-width="1.2"/>
+      <path d="M101 451Q105 457 116 457H478Q498 457 498 438" stroke="#fff" stroke-width="3"/>
+    </g>
+    <g transform="translate(100 72)">
+      <use xlink:href="#loop" y="0"/>
+      <use xlink:href="#loop" y="24.1"/>
+      <use xlink:href="#loop" y="48.2"/>
+      <use xlink:href="#loop" y="72.30000000000001"/>
+      <use xlink:href="#loop" y="96.4"/>
+      <use xlink:href="#loop" y="120.5"/>
+      <use xlink:href="#loop" y="144.60000000000002"/>
+      <use xlink:href="#loop" y="168.70000000000002"/>
+      <use xlink:href="#loop" y="192.8"/>
+      <use xlink:href="#loop" y="216.9"/>
+      <use xlink:href="#loop" y="241"/>
+      <use xlink:href="#loop" y="265.1"/>
+      <use xlink:href="#loop" y="289.20000000000005"/>
+      <use xlink:href="#loop" y="313.3"/>
+      <use xlink:href="#loop" y="337.40000000000003"/>
+      <use xlink:href="#loop" y="361.5"/>
+    </g>
+    <g fill="#183e83" font-family="Arial,sans-serif" font-size="13" font-weight="bold">
+      <text x="165" y="94" letter-spacing="1.9">HÀ CHÍ KIÊN</text>
+      <text x="465" y="94" text-anchor="end" letter-spacing="1.5">KTKT 1</text>
+    </g>
+    <path d="M163 106Q312 108 465 105" stroke="#6085bf" stroke-width="1.2"/>
+    <path d="M190 157Q302 154 435 155L440 169Q319 167 190 172Z" fill="#ffc8d6" opacity=".86"/>
+    <text x="314" y="164" font-family="Georgia,'Times New Roman',serif" font-size="47" font-weight="bold" font-style="italic" text-anchor="middle" fill="#173c88">Sổ tay học tập</text>
+    <!-- Nét mực trên trang vở -->
+    <g stroke="#174389" stroke-linejoin="round" stroke-linecap="round">
+      <g transform="translate(-8 1) rotate(4 321 294)">
+        <path d="M166 366Q281 362 454 365M182 372H225M341 375H401" stroke-width="1.7"/>
+        <path d="M194 354 222 329 427 325 447 351 421 365H198Z" fill="url(#hatch)" stroke="none"/>
+        <!-- Máy tính và bảng tính -->
+        <path d="M224 212Q224 206 231 206H398Q407 206 407 214L397 322H216Z" fill="#83acf2" stroke-width="3"/>
+        <path d="M228 212Q228 205 235 205L401 206Q409 206 408 213L399 321H219Z" fill="#c6deff" stroke-width="2.7"/>
+        <path d="M237 217H397L389 312 230 311Z" fill="#fffef9" stroke-width="2"/>
+        <circle cx="318" cy="211" r="1.5" fill="#143d86"/>
+        <g transform="translate(237 217) skewX(-4)">
+          <path d="M1 1H159V13H1Z" fill="#3774d7" stroke="none"/>
+          <path d="M6 6h2m4 0h2m4 0h2" stroke="white" stroke-width="2.7"/>
+          <path d="M12 28H66M12 38H66M12 48H66M12 58H66M12 68H66M13 78H65M35 29V78M55 29V78" stroke-width="1.1" stroke="#769ece"/>
+          <path d="M12 21H65V28H12Z" fill="#b3d8ff" stroke="none"/>
+          <path d="M81 22V78H148M92 58V78H102V58ZM112 47V78H122V47ZM132 33V78H142V33Z" fill="#81b4fa" stroke-width="1.8"/>
+          <path d="M112 47h10v30h-10Z" fill="#ffc2ce" stroke-width="1.5"/>
+          <path d="m86 48 18-14 12 3 20-17m-8 0h8v8" stroke-width="2.4"/>
+        </g>
+        <path d="M218 322 398 322 429 353 190 353Z" fill="#eff6ff" stroke-width="2.5"/>
+        <path d="M228 326H390L404 340 214 340Z" fill="url(#keys)" stroke-width="1"/>
+        <path d="M289 343H333L337 350H284Z" fill="#d6e6fb"/>
+        <path d="M190 353H429Q427 362 417 362H203Q192 361 190 353Z" fill="#91b2e4" stroke-width="2.4"/>
+        <path d="M263 356H349" stroke-width="2.3"/>
+      </g>
+      <!-- Sách gáy xanh và sổ nhỏ -->
+      <g stroke-width="2.2" transform="rotate(-3 210 341)">
+        <path d="M167 343H249Q244 353 247 363H166Q156 352 167 343Z" fill="#fff8ee"/>
+        <path d="M190 343H166Q154 350 166 363H191Z" fill="#568ce5"/>
+        <path d="M195 349H242M201 356H242" stroke-width="1" stroke="#849fd4"/>
+        <path d="M177 324H256Q247 334 255 343H177Q169 334 177 324Z" fill="#ffd6e4"/>
+        <path d="M186 324v19M192 324v19M229 334h15"/>
+        <path d="M168 305H236Q230 315 236 323H168Q155 314 168 305Z" fill="#fff"/>
+        <path d="M168 305H188V323H168Q155 314 168 305Z" fill="#90bdf3"/>
+        <path d="M195 311H231M204 317H229" stroke-width="1"/>
+      </g>
+      <!-- Tách cà phê -->
+      <g transform="translate(397 302) rotate(3)" stroke-width="2.5">
+        <path d="M42 12C73 2 72 43 44 44L44 37C62 34 61 14 44 20Z" fill="#fff"/>
+        <path d="M0 5Q8 1 47 5L44 50Q24 59 5 51Z" fill="#fff"/>
+        <ellipse cx="23.5" cy="5" rx="23.5" ry="6.5" fill="#c9ddff"/>
+        <ellipse cx="23.5" cy="7" rx="17" ry="3.5" fill="#284982" stroke="none"/>
+        <path d="M5 15L11 45M9 18 14 42" stroke="#7fa9e4" stroke-width="1.6"/>
+        <path d="M23 40C5 27 20 19 25 27 37 17 41 32 23 40Z" fill="#ffa5bd" stroke-width="1.6"/>
+        <path d="M13-7C22-19 4-20 14-31M28-9C38-23 19-24 31-41" stroke-width="1.8"/>
+      </g>
+      <path d="m206 225-10-15m7 24-17-5m229-20 9-13m-1 21 14-4m-257 65 4 5 13-15" stroke="#4485e1" stroke-width="3.3"/>
+      <path d="M180 397Q278 395 339 398M180 403H315" stroke="#829dcc" stroke-width="1.5"/>
+      <path d="M365 434Q408 423 451 425" stroke="#2a5cd2" stroke-width="1.9"/>
+      <path d="M361 405Q379 376 380 389Q379 397 365 419M398 382Q380 403 372 405Q382 399 384 412Q388 421 399 403Q389 419 401 414Q416 406 410 403Q402 403 403 413Q407 422 422 401L417 415Q433 393 429 406Q423 425 453 399M401 395l1-1M407 396l6-6 5 5" stroke="#2151ad" stroke-width="2.5"/>
+    </g>
+  </g>
+  <!-- Bút máy trên bìa sổ -->
+  <g transform="translate(578 136) rotate(18)" filter="url(#small)">
+    <rect x="-12" y="4" width="24" height="246" rx="11" fill="url(#pen)"/>
+    <path d="M-11 220H11L9 253 6 267H-6L-9 253Z" fill="url(#pen)"/>
+    <path d="M-8 265H8L11 278 0 305-11 278Z" fill="#f9d78b" stroke="#8c6930" stroke-width="1.4"/>
+    <path d="M0 304V279" stroke="#694d27" stroke-width="1.6"/><circle cy="279" r="2.5" fill="#694d27"/>
+    <rect x="-14" y="0" width="28" height="104" rx="9" fill="url(#pen)"/>
+    <path d="M-14 94H14V101H-14ZM-11 224H11V228H-11ZM-9 259H9V266H-9Z" fill="#ebbb5b"/>
+    <path d="M-14 95H14M-10 225H10" stroke="#fff6ba" stroke-width="2"/>
+    <path d="M-9 7H9L5 11H-1L1 70Q-3 78-6 69L-7 13Z" fill="#ffdc8e" stroke="#b68539" stroke-width="1"/>
+    <path d="M-4 16V66" stroke="#fff7cc" stroke-width="2"/>
+  </g>
+  <g transform="translate(47 327) rotate(-29)" filter="url(#small)" stroke="#d26b90" stroke-width="4.5" stroke-linecap="round">
+    <path d="M0 26V-17C0-30 22-30 22-17V24C22 43-7 43-7 23V-15M7 19V-12"/>
+  </g>
+</svg>
